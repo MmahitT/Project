@@ -1,0 +1,100 @@
+<html lang="en">
+<head>
+    <title>Registration Form</title>
+    <link rel="stylesheet" type="text/css" href="registration.css">
+</head>
+<body>
+
+<div class="container">
+   <h2>Grocery Shop Registration</h2>
+<form onsubmit="return validateForm()">
+    
+    <input type="text" id="name" placeholder="Full Name">
+    <br><br>
+    <input type="email" id="email" placeholder="Email Address">
+    <br><br>
+    <input type="text" id="phone" placeholder="Phone Number">
+    <br><br>
+    <input type="password" id="password" placeholder="Create Password">
+    <br><br>
+    <input type="password" id="confirmpassword" placeholder="Confirm Password">
+    <br><br>
+
+    <select id="role">
+        <option value="">Select Role</option>
+        <option value="Customer">Customer</option>
+        <option value="Supplier">Supplier</option>
+        <option value="Staff">Staff</option>
+    </select>
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    <p id="error"></p>
+
+
+
+ </form>
+
+</div>
+
+<script>
+ function validateForm(){
+
+    let name = document.getElementById("name").value.trim();
+    let email = document.getElementById("email").value.trim();
+    let phone = document.getElementById("phone").value.trim();
+    let password = document.getElementById("password").value.trim();
+    let confirm = document.getElementById("confirmpassword").value.trim();
+    let role = document.getElementById("role").value;
+
+    let error = document.getElementById("error");
+
+    let words = name.split(/\s+/);
+    if (words.length < 2) {
+        error.textContent = "Full Name must contain at least 2 words.";
+        return false;
+
+    }
+
+    let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!pattern.test(email)) {
+        error.textContent = "Enter a valid email address.";
+        return false;
+    }   
+
+    if (!/^[0-9]{10,11}$/.test(phone)) {
+        error.textContent = "Enter a valid phone number (10–11 digits).";
+        return false;
+    }
+    if (password.length < 6) {
+        error.textContent = "Password must be at least 6 characters.";
+        return false;
+    }
+    if (password !== confirm) {
+        error.style.color = "red";
+        error.textContent = "Passwords do not match.";
+        return false;
+    }
+    if (role === "") {
+        error.textContent = "Please select a role.";
+        return false;
+    }
+    error.style.color = "green";
+    error.textContent = "Registration successful!";
+    return false;
+}
+
+
+  
+
+
+
+</script>
+
+
+
+
+</body>
+</html>
+

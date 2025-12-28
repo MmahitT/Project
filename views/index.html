@@ -1,0 +1,325 @@
+<html lang="en">
+<head>
+    <title>Grocery Store</title>
+
+    <link rel="stylesheet" type="text/css" href="index.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body>
+  
+<header class="header">
+    <a href="#" class="logo"> <i class="fa fa-shopping-basket" aria-hidden="true"></i>Grocery</a>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#features">Features</a>
+        <a href="#products">Products</a>
+        <a href="#categories">Categories</a>
+        <a href="#review">Review</a>
+        <a href="#blogs">Blogs</a>
+    </nav>
+
+    <div class="icons">
+
+        <div class="fa fa-bars" id="menu-btn"></div>
+        <div class="fa fa-search" id="search-btn"></div>
+        <div class="fa fa-shopping-cart" id="cart-btn"></div>
+        <div class="fa fa-user" id="login-btn"></div>
+    </div>
+    <form class ="search-form">
+        <input type="search" id="search-box" placeholder="search here...">
+        <label for="search-box" class="fa fa-search"></label>
+    </form>
+    
+    
+</header>
+
+<!-- banner section -->
+<section class="home" id="home">
+    <div class="content">
+        <h3>fresh and <span>organic</span> products for you</h3>
+        <p>We offer fresh produce, quality groceries, 
+            and everyday essentials at prices you can trust. 
+            Everything you need for your home, all in one place.</p>
+        <a href="#" class="btn">shop now</a>
+    </div>
+</section> 
+
+<!-- features section -->
+<section class="features" id="features">
+    <h1 class="heading">Our <span>Features</span></h1>
+    <div class="box-container">
+        <div class="box">
+            <img src="img-1.png" alt="fresh and organic">
+            <h3>Fresh And Organic</h3>
+            <p>We source the freshest organic produce directly from local farms, ensuring quality and freshness in every product.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+            <img src="image-2.png" alt="free delivery">
+            <h3>Free Delivery</h3>
+            <p>Enjoy free delivery on orders above a certain amount. Fast and reliable delivery service right to your doorstep.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+        <div class="box">
+            <img src="image-3.png" alt="easy payments">
+            <h3>Easy Payment</h3>
+            <p>Secure and hassle-free payment options. We accept all major credit cards, debit cards, and digital wallets.</p>
+            <a href="#" class="btn">Read More</a>
+        </div>
+    </div>
+</section>
+
+<!-- products section -->
+<section class="products" id="products">
+    <h1 class="heading">Our <span>Products</span></h1>
+    <div class="products-slider">
+        <button class="prev-btn" id="prev-btn"><i class="fa fa-chevron-left"></i></button>
+        <button class="next-btn" id="next-btn"><i class="fa fa-chevron-right"></i></button>
+        <div class="slider-container">
+            <div class="box-container">
+                <div class="box">
+                    <div class="icons">
+                        <a href="#" class="fa fa-heart"></a>
+                        <a href="#" class="fa fa-shopping-cart"></a>
+                        <a href="#" class="fa fa-eye"></a>
+                    </div>
+                    <div class="image">
+                        <img src="https://via.placeholder.com/300x300?text=Fresh+Tomatoes" alt="Fresh Tomatoes">
+                    </div>
+                    <div class="content">
+                        <h3>Fresh Tomatoes</h3>
+                        <div class="stars">
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star"></i>
+                            <i class="fa fa-star-half-o"></i>
+                        </div>
+                        <div class="price">$12.99 <span>$15.99</span></div>
+                    </div>
+                </div>
+
+                <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Organic+Bananas" alt="Organic Bananas">
+            </div>
+            <div class="content">
+                <h3>Organic Bananas</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <div class="price">$8.99 <span>$10.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Fresh+Brocolli" alt="Fresh Brocolli">
+            </div>
+            <div class="content">
+                <h3>Fresh Brocolli</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <div class="price">$6.99 <span>$8.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Organic+Carrots" alt="Organic Carrots">
+            </div>
+            <div class="content">
+                <h3>Organic Carrots</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+                <div class="price">$4.99 <span>$6.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Fresh+Spinach" alt="Fresh Spinach">
+            </div>
+            <div class="content">
+                <h3>Fresh Spinach</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <div class="price">$5.99 <span>$7.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Organic+Apples" alt="Organic Apples">
+            </div>
+            <div class="content">
+                <h3>Organic Apples</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                </div>
+                <div class="price">$9.99 <span>$12.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Fresh+Strawberries" alt="Fresh Strawberries">
+            </div>
+            <div class="content">
+                <h3>Fresh Strawberries</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-half-o"></i>
+                </div>
+                <div class="price">$11.99 <span>$14.99</span></div>
+            </div>
+        </div>
+
+        <div class="box">
+            <div class="icons">
+                <a href="#" class="fa fa-heart"></a>
+                <a href="#" class="fa fa-shopping-cart"></a>
+                <a href="#" class="fa fa-eye"></a>
+            </div>
+            <div class="image">
+                <img src="https://via.placeholder.com/300x300?text=Organic+Potatoes" alt="Organic Potatoes">
+            </div>
+            <div class="content">
+                <h3>Organic Potatoes</h3>
+                <div class="stars">
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star"></i>
+                    <i class="fa fa-star-o"></i>
+                </div>
+                <div class="price">$7.99 <span>$9.99</span></div>
+            </div>
+        </div>
+        </div>
+    </div>
+</section>
+
+<script>
+
+    let searchForm = document.querySelector(".search-form");
+
+    document.querySelector("#search-btn").onclick = () =>{
+        searchForm.classList.toggle("active");
+    }
+
+    // Products Slider
+    const sliderContainer = document.querySelector('.slider-container');
+    const boxContainer = document.querySelector('.products .box-container');
+    const prevBtn = document.getElementById('prev-btn');
+    const nextBtn = document.getElementById('next-btn');
+    
+    let scrollAmount = 0;
+    const scrollStep = 275; // Width of box (26rem = ~260px) + gap (1.5rem = ~15px)
+
+    function getMaxScroll() {
+        return boxContainer.scrollWidth - boxContainer.clientWidth;
+    }
+
+    function updateButtons() {
+        const maxScroll = getMaxScroll();
+        // Always show both buttons
+        prevBtn.style.display = 'flex';
+        nextBtn.style.display = 'flex';
+    }
+
+    nextBtn.addEventListener('click', () => {
+        const maxScroll = getMaxScroll();
+        scrollAmount += scrollStep;
+        if (scrollAmount > maxScroll) {
+            scrollAmount = maxScroll;
+        }
+        sliderContainer.style.transform = `translateX(-${scrollAmount}px)`;
+        updateButtons();
+    });
+
+    prevBtn.addEventListener('click', () => {
+        scrollAmount -= scrollStep;
+        if (scrollAmount < 0) {
+            scrollAmount = 0;
+        }
+        sliderContainer.style.transform = `translateX(-${scrollAmount}px)`;
+        updateButtons();
+    });
+
+    // Handle window resize
+    window.addEventListener('resize', () => {
+        const maxScroll = getMaxScroll();
+        if (scrollAmount > maxScroll) {
+            scrollAmount = maxScroll;
+            sliderContainer.style.transform = `translateX(-${scrollAmount}px)`;
+        }
+        updateButtons();
+    });
+
+    // Initialize button visibility
+    updateButtons();
+    
+</script>
+
+</body>
+</html>

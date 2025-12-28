@@ -1,0 +1,19 @@
+body
+{
+    font-family: Arial;
+    margin: 50px;
+    padding: 30px;
+    background-image: url(background1.jpg);
+    background-size: cover;
+ 
+}
+.container
+{
+    width: 400px;
+    margin: auto;
+    background: rgb(173, 183, 115);
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    
+}
